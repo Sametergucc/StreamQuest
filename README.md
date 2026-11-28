@@ -6,7 +6,7 @@
 
 StreamQuest turns a livestream into a shared gameplay challenge. Viewers suggest what the creator should attempt, vote on the next challenge, and can fund a GTA V race reward with test tokens on Solana. The streamer decides whether to accept. A verified win pays the streamer, and eligible failed or expired quests let contributors claim their original amounts.
 
-[Open the web demo](https://streamquest-discovery-bdpyud27m-sameterguccs-projects.vercel.app) · [How a quest works](#how-a-quest-works) · [Devnet receipts](#devnet-receipts) · [Run locally](#run-locally)
+[Open the web demo](https://streamquest-watch-demo.vercel.app) · [How a quest works](#how-a-quest-works) · [Devnet receipts](#devnet-receipts) · [Run locally](#run-locally)
 
 ## The problem
 
@@ -38,7 +38,7 @@ flowchart LR
 
 | Surface | Experience | Where |
 | --- | --- | --- |
-| Welcome and game gallery | Choose from six games, including GTA VI, GTA V, Counter-Strike 2, Apex Legends, Cyberpunk 2077, and Forza Horizon 5. Open Twitch channels or share a watch room from a Twitch or YouTube link. | [Hosted web demo](https://streamquest-discovery-bdpyud27m-sameterguccs-projects.vercel.app/enter) |
+| Welcome and game gallery | Choose from six games, including GTA VI, GTA V, Counter-Strike 2, Apex Legends, Cyberpunk 2077, and Forza Horizon 5. Open Twitch channels or share a watch room from a Twitch or YouTube link. | [Hosted web demo](https://streamquest-watch-demo.vercel.app/enter) |
 | Broadcast rooms | Creators publish a Twitch or YouTube link. Viewers can move and resize the translucent challenge panel over the video, including in fullscreen. | Local stack |
 | Community challenges | Viewers propose rules and vote. The creator can accept or decline the winning proposal. | Local stack |
 | Funded GTA V races | Contribute test rewards, vote, submit race results, and reconcile the payout or refunds against finalized chain state. | Local stack and [recorded Devnet runs](docs/DEVNET_SOL.md) |

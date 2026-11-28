@@ -3,6 +3,7 @@
 ## 2026-11-28 — Shareable watch rooms
 
 - Added a watch-room form to all six Vercel game pages. Valid Twitch and YouTube links open the existing player with a room URL visitors can share.
+- Assigned the stable `streamquest-watch-demo.vercel.app` address to the watch-room preview.
 
 ## 2026-11-28 — Vercel discovery preview
 

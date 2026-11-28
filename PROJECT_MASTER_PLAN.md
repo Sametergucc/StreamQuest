@@ -22,7 +22,7 @@ The welcome page uses the supplied StreamQuest wordmark and white Liquid Glass c
 
 The home page transitions into a dusk sky behind “How a quest works.” A vertical line advances with scrolling and highlights each of the three glass cards. Desktop cards alternate around the line and mobile cards sit beside it. Reduced-motion users get a static sky and fully visible content.
 
-The Vercel build serves the discovery frontend as a public Preview. Guests can browse the game gallery and open a link-shared Twitch or YouTube watch room. Shared room listings, voting, and challenge funding use the full stack. The SOL Devnet API runs on the local machine. [StreamQuest Vercel Preview](https://streamquest-discovery-bdpyud27m-sameterguccs-projects.vercel.app)
+The Vercel build serves the discovery frontend as a public Preview. Guests can browse the game gallery and open a link-shared Twitch or YouTube watch room. Shared room listings, voting, and challenge funding use the full stack. The SOL Devnet API runs on the local machine. [StreamQuest Vercel Preview](https://streamquest-watch-demo.vercel.app)
 
 **Don't just watch. Control the game.** StreamQuest lets viewers propose approved gameplay challenges, fund their rewards in a Solana escrow, vote on the next challenge, and watch a streamer attempt it. A trusted, AI-assisted verifier examines gameplay evidence; the program pays the streamer on verified success or permits each contributor to claim a refund on failure, rejection, cancellation, or expiry. The first working path is GTA V `RACE_WIN` with valueless SQUSD on a local validator and then Devnet.
 
