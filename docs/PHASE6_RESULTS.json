@@ -1,0 +1,187 @@
+{
+  "program_id": "DVJ2q2uu2c6mDAsDnXhQC3NxJ6ixUxQPP4RbkbHgLg6r",
+  "reward_mint": "AD4uHGkXdEBbqAPJgNoghc1EiDjwZJnxpsv5PZMuTAFM",
+  "rpc": "http://127.0.0.1:18899",
+  "run_directory": "/tmp/streamquest-phase6-RZkakJ",
+  "genesis_hash": "4XxXHYtu4UM1eMipQAkCYPq3JKaqwGS9L5X5e46VLnCj",
+  "signatures": {
+    "airdrop": [
+      "2bKBGRSv3K5w2s6CWaGPQxpAuWmUGvGZhWvoH6HM1Y9seJMC1tbopFRbushQavzHzUAA125XfGDWpuGR8yGcSmJ6",
+      "5xPjfzBY4mkBRQKqWZhUhrB2JsrybXMNeyP7iVNPUL7HBKkmMD4K7WT5ApQ6kz2RKVZrAUa9JaNMR2zgtuGtJ2d3",
+      "59A6cguYrjma23FaB4s2yLBZ6oTfySZ3mrY4pAxgdfyz69S9przKgX4681n7BW3yBunyPvbwksDi8YcQU1k6cvwq",
+      "GkN7LT3FNxYJDrWL3e99BBUxAiDxF3xmH4Hhc6nAtiMn1sAe9HG5uY5HbtPdgaym75CFPgBKxeC2dikiuBCdutV",
+      "dQPcLHyPjyrxTzRYYYRjVBJYbJHjK3HojkFzhKqveWd38y1vtHDQw3j3JbVXLaVjEmSyZ9WLWYYhYyRrNtJQfBW",
+      "3Nct9MnZFGwWounG67W3hx8j9V8GUeSn19KHvibVXGQwXJ27NCfk5MeY9Fr6GPcLFdBNEwt3PRmJMynX5LsR1jf2",
+      "24hJCxEmMrWi2rhMdGdwfTJPCngFfkw1ek5SX2XZRFn8t6qoiGU3ha56U4MoQ8sKyBidieTLwGrwaBPQcDEBftp8"
+    ],
+    "config": [
+      "2z8P5J7cA9gESQVRnTF4oofPKTAv2SzUhiFcnvn2fP5jmFuG7e7fT3QJ7g61vj2cWZUrVZcCBMUtJtcdVW3FrBoo"
+    ],
+    "single_success": [
+      "3DCKz63QqFJndvkRcsMxA6fAkeBsZ6qPn3TtsQqSzKLt64Smk2dyzADesD4STvEDdFkfq12qMhLRWJq4cyQkTtZ3",
+      "iVAxo4CSBCLEttak2pxULLAqvzrf9NYgdBao21yz2gyjXeLvdW6zNHJK5CZLR5rWfpaK9Am3ZcozEvNYQGt9M1o",
+      "5tWEzD18pgry4JSpEgAGDSYzQiGXptmQz6ozoMJYRmUgGkHrBkMWPDcTtejvxonABKB2YSvR3HDwSsEtb5UWL2FC",
+      "5V69jvrNskPEuFZQXoY1AQ1aeJ95AjyJGuuY3HG471Lc5XEJVMhbjqfNvyoR1Lhx7dRakqQz6FD5idMuv99N75D1"
+    ],
+    "multiple_success": [
+      "57NLGzCJyeNxevHJTMqPXDdVe1gAF181Bd4NA5GD3auFkzXwRzBhjFqtx3fQZJTz7qGq9CjFArjSYksLXZNobjkC",
+      "2yPqbvExDE1RAG4qTTaKAUJYAiiB68HeajbsT7xqpzF4zr9phRGP4UraLF4AoMttfTgTUZL9BJFcSYgWWbiSPM84",
+      "5zEzzV8wbfs8mabQMe9vLUEBXSJhHAAPUtU6UM5n59ijejLsHqSSzAJZFWdmisgZprRaC6Bjs1zFPdSZGzfPyW2Y",
+      "giXET4RMEQgkNc2u15D6GwDgsWWCNwnYS8gcWW9HaaiJHSF1qa43W6qsP5dQgrPNV3A2rNDTp6cQdPA5R8PHxgu",
+      "XCb8MgZZRFiwfCb5467LLRwurfFsAKPBMeY58N5HL2cNETK1TNYTPTSyLgWCWCv9tGgpjhxuRZiBpiMQtncNbeC"
+    ],
+    "failure_refunds": [
+      "3srVhjhjfxoXDKHdajYPYFvdRXsHVMtFjyBSiseeC6FvNs1XTjfVAPcLB8a3xztWP4wE5hZc4SLf8Ch2nVRE22nt",
+      "3Rbdyhmtvvg7qwqtd42eY2MsKap9Av3E7J9HW42gWxnHc3QzuyQfGCQRVX9sdjQXGC15HNbLzdbDfQFHN6jLKEn1",
+      "4LUByXjuoS573HqhPMxXjd1vG4hyQK6BshUDhVRqZjmqNpz7sJZQncC2ib1uzgqBet11pv4L9EUwsfq3VW4ZCAyz",
+      "7SZsfkw6BAn8ZzXjGtz37u3vUWAAj1UqsdbHkZQAysJ8YwYrdQmoL1EuPAT8VhibVQ2MarrMMSZ5FKhurqyhzzQ",
+      "45Zzx5t8ou7dYj8Ra28oKWYdxWTt2qKzWyD5Gmx1y2ZbjRM6K4YA8JYoxPh11ozW65piNLUkmvRzZUPjNXNNpD7y"
+    ],
+    "rejection": [
+      "41VCUByKP4Xn2WgtqxbSEWXnzZjdMcQBPPAyoVFatXBpFER36UcfMszxWLdwn9gwMgmcGzdgvgkFno5Rnrg7wjYq",
+      "LHnY1ZCnw9qtEBqdDBCBLJSfL2MjtAYWafJciD1dMDbZceiK93wixGzwFoRCoxSdAxrAHghqGmLw5Vhog74AEmk",
+      "3gbY2933CWStwUs2QsaKfWRX8v9haCXbn6nsrATDvNvPJCL72dBYEz7LP3uu4dP75pxaRXfWMqkwhzRZuV57uEdG",
+      "5SyAoMVdQ8KgUGs7G3wDfGxkYxbBZcoPUpU4gGWuEeFjxYvb11e45ZDn63rGXLRVrysodRFbeE7WeaoqSwfnw6dp"
+    ],
+    "expiry": [
+      "4aYPLMzDZ316DHHBDPEPNDdsX1F7MfN6fRzFdkHYKm3FoqAdYdbSNUHMfxT7GbrT5e4wYjXFBLDPUHyt5XYkzCXr",
+      "5k5s19Ag9ad5hicDfTSN4L538Kt1XwstZYvH1tMU7NjWWQJkRnmpggCE6yB7Wo9TXxNvgoJBbjtrkwVHpDmy6AeU",
+      "4Ah6VyP1k2UVfvuJrYJpbTpqA4DmiXxdaHXd4iQZUEWjsZ1sGEcrTxpst7QbfggdT75biEwY9fa3pgcVMni7PzQc",
+      "4xwzsAKWbrViYwHMAjHHu1HvjG4HKCEQ2rXXE3qukdJuA5mExuHH4wu9qH9B3eoEu3rfr2C92fqDivNmYdzp2kbP"
+    ],
+    "manual_review": [
+      "5BiyG9Xq7owodazhwY625urZPEX7bzLof6tXYG89ieiCz2mngMw3rigEFcsW1oQaxBeB5CB5seEvX9a4s9PGxohq",
+      "4a75AwtyeX91eoqNHoANhtQM8yDGjoxiiuDAUdbSvVPkwixUQxXh2iSPyZyCETQ7E4qZenXHpvvm9rQHmwEBwixW",
+      "2BFZnkY7hWA8oSQNktVAddSgXi3HaYodVSzZdJdExBSUCQ4vmktuA95PRk8neuj53BgjuKCEH6PwewnJwkcJMD7p",
+      "4J8CUov6nVw389yx4fDJTu5T7JcoJs9TBNPybZJmWUEFpQxg9y1gm5hDYetd6zPcnuwA2EfqCkSUDsGRX7a13VRw"
+    ],
+    "/quests/7ce6ebdd-54cf-4573-935d-8eb194f78860/verification": [
+      "TVgrybgv3EJQUmkv2e9mkMWDvr7TVuKJBNdiXatAHpHDSDne9PCmyXf3ULMApZE6smwfPMy7SM7H78X1M8aFumY"
+    ],
+    "/quests/7ce6ebdd-54cf-4573-935d-8eb194f78860/settlement": [
+      "5g1xL9rbgsK1CrZ6F51XjHe6uvtQvxz8fGGvy5cPDHuNPtskVCxoqQgxt1bXLXGDeZH23xaYG2gFEVsi3NfKrEZm"
+    ],
+    "/quests/b71a7654-9826-4686-aa25-c17d8e2e5922/verification": [
+      "47xTcqKMuJgFg93Aos5rVoFXnzUZ2ZsoPtqsqN7tYo6ayPFnCA4k38MP5zz7URhskvYTv9PkNL6KMPajZT7zHgQ3"
+    ],
+    "/quests/b71a7654-9826-4686-aa25-c17d8e2e5922/settlement": [
+      "TE7BnyWxZXrmEHKFqemgpYYj3otYp4xSemjyf9A8QBh9AAHJcN5MFMKN2ujGQXXgBxsydAmWY1rtwTGoKBEoi7g"
+    ],
+    "/quests/f60ff22e-3cd9-496f-afb8-bb3bda7a5eac/verification": [
+      "428iiz9Q2pdbqGuFiXkKsu8WUeXAqbWAEzv6e7rHdwhkhni7AMBgn8qPqrnoizL4M7n9K6Av3MW9GKfFppbHUoDS"
+    ],
+    "/quests/f60ff22e-3cd9-496f-afb8-bb3bda7a5eac/settlement": [
+      "63QXqcPM3TJ2TVHHNBdET7jrrcHdV78a3oQDXRt1fmeHfWfqaibvJxHxBdJ63hkwijJYBpiZLYY5dUTH3VMmUTyu",
+      "31qBxVKEmhqcbM4LoB7WNb3dN2BupLVGX92pdovdicDHxtqnGQsBVuKAPeDVQbiDGDYQFnD5gf1gXqJ9BNuyLFbh"
+    ],
+    "/quests/7c9e3773-c129-416c-9eb5-a5d513399aa3/settlement": [
+      "3xQc9uHzbTVfXQypF6F9AUCqKp6iH1XJz7UBhW8Y7yozt2gzhCNz4yTuLnAzWn7Q5XX98uQPygsrbs2VmZ2tbQMc"
+    ],
+    "/quests/d8462c9e-a3e1-4898-8502-e9e52ca542b7/verification": [
+      "5F1t8iriY2X2zDSgWxq95gHeA2aeunYDwyhsWp9EgLmWZ49XnSQpHWRZ8nmgQA8r7qvrquqr8YXU4ip3nQJFXqXB"
+    ],
+    "/quests/d8462c9e-a3e1-4898-8502-e9e52ca542b7/settlement": [
+      "2XG1dxyv2yGwTXoiKEUktnGzniHyqh6Dtob1FnjE9syVBKqWzB7EazjePmZua3VBjmroyFLBosYWqSKXkXMwHpXz"
+    ],
+    "/quests/bad77c25-8aa7-4bc0-9c15-20d82d166a02/verification/expire": [
+      "64XqCYs7tpoL3ctUt9E2FdyEDYfBKNikDy77cnLh8388vzrvjbbKnmcYshDooqaThmuJ1XjFvxLtmLdmPJQD8vvR"
+    ],
+    "/quests/bad77c25-8aa7-4bc0-9c15-20d82d166a02/settlement": [
+      "7nEzoyyrrxsjNYDhZoog8tDC6mym1Y2z3DfKtEfNqvzebouKsbYwXUTCSnJ9tyvFBFpXavqNibw1Qvm2qF5XjNu"
+    ]
+  },
+  "results": [
+    {
+      "scenario": "single_success",
+      "quest_address": "8Xf4s3UoC62No24szWHw9ms9xF9cAhVXTnWHFhBtByzR",
+      "api_quest_id": "7ce6ebdd-54cf-4573-935d-8eb194f78860",
+      "total_base_units": "1000000",
+      "streamer_delta_base_units": "975000",
+      "fee_delta_base_units": "25000",
+      "refunds": [],
+      "status": "PASS",
+      "api_status": "paid",
+      "vault_base_units": "0"
+    },
+    {
+      "scenario": "multiple_success",
+      "quest_address": "Fb6TrnhC3Fhx5L7iubAvThVniGYUeC42FhnPYwmZWruQ",
+      "api_quest_id": "b71a7654-9826-4686-aa25-c17d8e2e5922",
+      "total_base_units": "2000000",
+      "streamer_delta_base_units": "1950000",
+      "fee_delta_base_units": "50000",
+      "refunds": [],
+      "status": "PASS",
+      "api_status": "paid",
+      "vault_base_units": "0"
+    },
+    {
+      "scenario": "failure_refunds",
+      "quest_address": "3zKWZdxkTgqs3hLE6e51qWFfCkDb9guPL2EjGhCk9ox4",
+      "api_quest_id": "f60ff22e-3cd9-496f-afb8-bb3bda7a5eac",
+      "total_base_units": "2000000",
+      "streamer_delta_base_units": "0",
+      "fee_delta_base_units": "0",
+      "refunds": [
+        {
+          "wallet": "FLzT55pjGaQQ7T5UxN7oTPFCE8ARjML9CGWCC7JVaHz4",
+          "delta_base_units": "1000000",
+          "api_status": "refundable"
+        },
+        {
+          "wallet": "B2h95mFBAzUEC95Jf2Hhy6MyYoYxhfmsEK8Zqea983fD",
+          "delta_base_units": "1000000",
+          "api_status": "refunded"
+        }
+      ],
+      "status": "PASS",
+      "api_status": "refunded",
+      "vault_base_units": "0"
+    },
+    {
+      "scenario": "rejection",
+      "quest_address": "6q3DWKihN63tHMTNGdnVuLYFuJAuSZS6myWZQi9G3Tn7",
+      "api_quest_id": "7c9e3773-c129-416c-9eb5-a5d513399aa3",
+      "total_base_units": "1000000",
+      "streamer_delta_base_units": "0",
+      "fee_delta_base_units": "0",
+      "refunds": [
+        {
+          "wallet": "FLzT55pjGaQQ7T5UxN7oTPFCE8ARjML9CGWCC7JVaHz4",
+          "delta_base_units": "1000000",
+          "api_status": "refunded"
+        }
+      ],
+      "status": "PASS",
+      "api_status": "refunded",
+      "vault_base_units": "0"
+    },
+    {
+      "scenario": "manual_review",
+      "quest_address": "4nYUJv34qcCUdYcn1Kwc7XhP228RzBWr3pX4FCPe2d8m",
+      "api_quest_id": "d8462c9e-a3e1-4898-8502-e9e52ca542b7",
+      "total_base_units": "1000000",
+      "streamer_delta_base_units": "975000",
+      "fee_delta_base_units": "25000",
+      "refunds": [],
+      "status": "PASS",
+      "api_status": "paid",
+      "vault_base_units": "0"
+    },
+    {
+      "scenario": "expiry",
+      "quest_address": "ERmhssNK9Dx8G5XYbM4uGbp4ryWArKShYCMaiGLrPtD6",
+      "api_quest_id": "bad77c25-8aa7-4bc0-9c15-20d82d166a02",
+      "refunds": [
+        {
+          "wallet": "FLzT55pjGaQQ7T5UxN7oTPFCE8ARjML9CGWCC7JVaHz4",
+          "delta_base_units": "1000000",
+          "api_status": "refunded"
+        }
+      ],
+      "status": "PASS",
+      "api_status": "refunded",
+      "vault_base_units": "0"
+    }
+  ]
+}

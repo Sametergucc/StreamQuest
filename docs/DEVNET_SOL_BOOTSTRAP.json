@@ -1,0 +1,37 @@
+{
+  "cluster": "devnet",
+  "program_id": "Ah7QkzBa6qrUYWyFVLF5ssvEYdiwmRb7u7fLBgiZXXXP",
+  "reward_mint": "So11111111111111111111111111111111111111112",
+  "reward_decimals": 9,
+  "config": "EFKLajtiHyrBr2witiNgBuSd32MMzcwLndqPtTR6Nd7h",
+  "platform_fee_bps": 0,
+  "verifier": "JE3Q5EWzLZCJMCGJu7ox5YiMhZS12EF4LqvtdC1syJiT",
+  "coordinator": "45WZLcjqx1P2M36iJAwpsiDXRSKFrpueRjeJmptK8dYS",
+  "streamer": "22nEvpNaQfeNfkzuhvXr2Z1E15jQpzUvBWWaeVW3YRcb",
+  "viewer_a": "BkUiRH6n5KZ4nznCFkVoPrFpQfZ44WMiyTBN1dgZT5xX",
+  "viewer_b": "8xYD6qH2mFMHhteZ2PUY7hJx546p4CGtuS9MDnFPBiJF",
+  "signatures": [
+    "5tFaMMwHwycYTCGEUSrU4aTJnU3MGBFJx1F1CCqyaaNU3D4quzoH8MLLmbVhyzC1XxcQw4XiB67X8fiSX2FjKdVr",
+    "2w895rzMquovJ4qEu2xehEmGYaktkHM8MW4ceY8Y9bzWSw98sB9TjywiuMYLGstshDmTbDRKtnrLAuk1JZZ5RcH3"
+  ],
+  "receipts": {
+    "config": {
+      "label": "initialize SOL config",
+      "signature": "5tFaMMwHwycYTCGEUSrU4aTJnU3MGBFJx1F1CCqyaaNU3D4quzoH8MLLmbVhyzC1XxcQw4XiB67X8fiSX2FjKdVr",
+      "state": "finalized",
+      "recent_blockhash": "G9CMZUBZhaygodTV9WHuhk4UuYd1TBbq65RABEWoE1Qe",
+      "last_valid_block_height": 514288431,
+      "signed_at": "2026-11-28T11:08:05.003507+00:00",
+      "slot": 527207480
+    },
+    "actors": {
+      "label": "fund and prepare demo actors",
+      "signature": "2w895rzMquovJ4qEu2xehEmGYaktkHM8MW4ceY8Y9bzWSw98sB9TjywiuMYLGstshDmTbDRKtnrLAuk1JZZ5RcH3",
+      "state": "finalized",
+      "recent_blockhash": "7yZNhGo6RDGZdiYKsvDFmmZRbXehVhis8Mv48kzQzxpn",
+      "last_valid_block_height": 514288450,
+      "signed_at": "2026-11-28T11:08:09.204641+00:00",
+      "slot": 527207497
+    }
+  }
+}

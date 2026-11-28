@@ -1,0 +1,236 @@
+{
+  "cluster": "devnet",
+  "evidence_mode": "recorded_fixture_replay",
+  "capture_timestamp_scope": "demo_replay_window_not_original_gameplay",
+  "status": "complete",
+  "receipts": [
+    {
+      "label": "success:create",
+      "signature": "65CjMpMZ2Q4ZaHwZvwzErySJpNd7vaHgbMeN4562tvhofksop6FP5S3eryJugWrtJTuvJfi1YJujep8BvufbgG2u",
+      "status": "finalized",
+      "recent_blockhash": "13pPdCRcLerrYYzU7NkwvSmoDfWYS1D5UVYegyUApEHt",
+      "last_valid_block_height": 514289117,
+      "signed_at": "2026-11-28T11:10:50.626Z",
+      "explorer": "https://explorer.solana.com/tx/65CjMpMZ2Q4ZaHwZvwzErySJpNd7vaHgbMeN4562tvhofksop6FP5S3eryJugWrtJTuvJfi1YJujep8BvufbgG2u?cluster=devnet",
+      "slot": 527208164,
+      "finalized_at": "2026-11-28T11:10:52.549Z",
+      "observed_finality_ms": 1923
+    },
+    {
+      "label": "success:fund:0",
+      "signature": "2mcKA3yuLZK66X2TQbzNtG8HyrQTzFahY7LDoHcbCR36iKo3aHG7u6cBA4uQXSmJBz6oSfu2avkNzgV3QW8oRbsg",
+      "status": "finalized",
+      "recent_blockhash": "GEMrbS2t5Y9FPwCmr9L8zWmd6jRwene1FKNkbHYpKotw",
+      "last_valid_block_height": 514289125,
+      "signed_at": "2026-11-28T11:10:52.663Z",
+      "explorer": "https://explorer.solana.com/tx/2mcKA3yuLZK66X2TQbzNtG8HyrQTzFahY7LDoHcbCR36iKo3aHG7u6cBA4uQXSmJBz6oSfu2avkNzgV3QW8oRbsg?cluster=devnet",
+      "slot": 527208172,
+      "finalized_at": "2026-11-28T11:10:54.577Z",
+      "observed_finality_ms": 1914
+    },
+    {
+      "label": "success:fund:1",
+      "signature": "3B18RFvTU1h5NZgXTaQs3syeHPr8YE4DrxgyCN7hvGbXHNvzLNP8ijRKopvkuqQ6fgQR5Zj9QmYaUR7Zir4h1Jsw",
+      "status": "finalized",
+      "recent_blockhash": "D5874YHNycskA2JMeyQBapk365aQBHMMQtzYKcPgignZ",
+      "last_valid_block_height": 514289135,
+      "signed_at": "2026-11-28T11:10:55.258Z",
+      "explorer": "https://explorer.solana.com/tx/3B18RFvTU1h5NZgXTaQs3syeHPr8YE4DrxgyCN7hvGbXHNvzLNP8ijRKopvkuqQ6fgQR5Zj9QmYaUR7Zir4h1Jsw?cluster=devnet",
+      "slot": 527208181,
+      "finalized_at": "2026-11-28T11:10:57.212Z",
+      "observed_finality_ms": 1954
+    },
+    {
+      "label": "success:select",
+      "signature": "4kJbszXv3z6fCPxGH5ThM7kk7PYKGH6a5smitUCxSeusb6RdDF8awbNdfzfRzRuajdMto1TEzshmHS4cdu1hbnSz",
+      "status": "finalized",
+      "recent_blockhash": "bcbCQ2DcA9pkDHcAXJpK4mDbVBiJySnquggapvVoRYA",
+      "last_valid_block_height": 514290109,
+      "signed_at": "2026-11-28T11:14:53.556Z",
+      "explorer": "https://explorer.solana.com/tx/4kJbszXv3z6fCPxGH5ThM7kk7PYKGH6a5smitUCxSeusb6RdDF8awbNdfzfRzRuajdMto1TEzshmHS4cdu1hbnSz?cluster=devnet",
+      "slot": 527209171,
+      "finalized_at": "2026-11-28T11:14:55.478Z",
+      "observed_finality_ms": 1922
+    },
+    {
+      "label": "success:accept",
+      "signature": "3mLhnbnpckDXHEdahjTq41t45t98coJh8mxEKgMb8VjqvWSqRpWNBpQBRPn4sKuDw45WP9HttC1saadd77uTfT4c",
+      "status": "finalized",
+      "recent_blockhash": "5YFxJ4JWnwjgzj8yTwZbd8Kn4AqutEFDYwvSAYreVHx4",
+      "last_valid_block_height": 514290119,
+      "signed_at": "2026-11-28T11:14:56.218Z",
+      "explorer": "https://explorer.solana.com/tx/3mLhnbnpckDXHEdahjTq41t45t98coJh8mxEKgMb8VjqvWSqRpWNBpQBRPn4sKuDw45WP9HttC1saadd77uTfT4c?cluster=devnet",
+      "slot": 527209182,
+      "finalized_at": "2026-11-28T11:14:58.126Z",
+      "observed_finality_ms": 1908
+    },
+    {
+      "label": "/quests/a6ee5567-e9d5-4b75-92d8-48b5ea0994b5/verification",
+      "signature": "5VgczVA2RgsbbMbv9ix6tra4wNWhZQLekPmPg8vssXZA7CDPq4MsTNsc9P2NXV4syvpRNfGtqTZj7P1vQ8857gDC",
+      "status": "finalized",
+      "recent_blockhash": "3hfHJy3NDgmPXSTQWDoHy6umeP62KArhTEupFzkoRPuN",
+      "last_valid_block_height": 514290162,
+      "signed_at": "2026-11-28T11:15:06.508Z",
+      "explorer": "https://explorer.solana.com/tx/5VgczVA2RgsbbMbv9ix6tra4wNWhZQLekPmPg8vssXZA7CDPq4MsTNsc9P2NXV4syvpRNfGtqTZj7P1vQ8857gDC?cluster=devnet",
+      "slot": 527209224,
+      "finalized_at": "2026-11-28T11:15:08.438Z",
+      "observed_finality_ms": 1930
+    },
+    {
+      "label": "/quests/a6ee5567-e9d5-4b75-92d8-48b5ea0994b5/settlement",
+      "signature": "2mPuyWHyFEPrCcpxMuA2weDot3Swg7TmMmLP5yVgXyYH6JPo6LN1igpQdFQ2s1paM7wmTW7pRZVEngsox1QYy9s5",
+      "status": "finalized",
+      "recent_blockhash": "5RC38m5H8q9xUNs19KCu6Gv1SPyhiTL35voxS66YLzc4",
+      "last_valid_block_height": 514290178,
+      "signed_at": "2026-11-28T11:15:10.337Z",
+      "explorer": "https://explorer.solana.com/tx/2mPuyWHyFEPrCcpxMuA2weDot3Swg7TmMmLP5yVgXyYH6JPo6LN1igpQdFQ2s1paM7wmTW7pRZVEngsox1QYy9s5?cluster=devnet",
+      "slot": 527209240,
+      "finalized_at": "2026-11-28T11:15:12.249Z",
+      "observed_finality_ms": 1912
+    },
+    {
+      "label": "failure:create",
+      "signature": "2AqCZrEDNqoqThnKroLY2PcSzPbFGxm5q3EuA6yGhXLuqxDa31VBuxUTTUebw9HFc7vPtFYwyYHHKvKp1fCUHauK",
+      "status": "finalized",
+      "recent_blockhash": "DR9gJF7ZZXQ1iFk263bdTT9f3BgM19PyJMdtnRDN78E8",
+      "last_valid_block_height": 514290191,
+      "signed_at": "2026-11-28T11:15:13.560Z",
+      "explorer": "https://explorer.solana.com/tx/2AqCZrEDNqoqThnKroLY2PcSzPbFGxm5q3EuA6yGhXLuqxDa31VBuxUTTUebw9HFc7vPtFYwyYHHKvKp1fCUHauK?cluster=devnet",
+      "slot": 527209253,
+      "finalized_at": "2026-11-28T11:15:15.512Z",
+      "observed_finality_ms": 1952
+    },
+    {
+      "label": "failure:fund:0",
+      "signature": "4FxnJ5x6LyYa9JP884XZbgt2MwxxrSJwhoLgLa7nodtudmHQYPnaK8GBRk7KwRWpK6PMoYLs1WRpWHR7tnhPcfvG",
+      "status": "finalized",
+      "recent_blockhash": "J9apEJM7RoPmVdsAfB2cdviNkFGBEmk3ryTMyr5S75QX",
+      "last_valid_block_height": 514290199,
+      "signed_at": "2026-11-28T11:15:15.639Z",
+      "explorer": "https://explorer.solana.com/tx/4FxnJ5x6LyYa9JP884XZbgt2MwxxrSJwhoLgLa7nodtudmHQYPnaK8GBRk7KwRWpK6PMoYLs1WRpWHR7tnhPcfvG?cluster=devnet",
+      "slot": 527209262,
+      "finalized_at": "2026-11-28T11:15:17.586Z",
+      "observed_finality_ms": 1947
+    },
+    {
+      "label": "failure:fund:1",
+      "signature": "3zwKi8yVSoWcu2fh6bbaYZNciddpSKFAM3hCe3ibhU6s9ChTht1rsumyJ9s44kVhptD6QZBG76SGog6nCf5ygejx",
+      "status": "finalized",
+      "recent_blockhash": "AELfnXDdNLt4hpLxKZtAFXUnkTCVXppw3AnZDFiiw196",
+      "last_valid_block_height": 514290211,
+      "signed_at": "2026-11-28T11:15:18.285Z",
+      "explorer": "https://explorer.solana.com/tx/3zwKi8yVSoWcu2fh6bbaYZNciddpSKFAM3hCe3ibhU6s9ChTht1rsumyJ9s44kVhptD6QZBG76SGog6nCf5ygejx?cluster=devnet",
+      "slot": 527209272,
+      "finalized_at": "2026-11-28T11:15:20.224Z",
+      "observed_finality_ms": 1939
+    },
+    {
+      "label": "failure:select",
+      "signature": "3h5i3CNvcwWB7ww4eWc9xYoYxvhXF6RLnPupJYNzNV5RoMXAApLRVQyV93Q3PNfRszp9nknmaHTZm8hjSgp2VcA3",
+      "status": "finalized",
+      "recent_blockhash": "47Mw2Zx7XrSo72QpzJjivxvg2938YZEh2FFzjHZM7nQV",
+      "last_valid_block_height": 514291186,
+      "signed_at": "2026-11-28T11:19:15.965Z",
+      "explorer": "https://explorer.solana.com/tx/3h5i3CNvcwWB7ww4eWc9xYoYxvhXF6RLnPupJYNzNV5RoMXAApLRVQyV93Q3PNfRszp9nknmaHTZm8hjSgp2VcA3?cluster=devnet",
+      "slot": 527210264,
+      "finalized_at": "2026-11-28T11:19:17.957Z",
+      "observed_finality_ms": 1992
+    },
+    {
+      "label": "failure:accept",
+      "signature": "2tCNg7avCUXoNihDXUbqcuT5eDs7joX5EEQ1duiRzpoF7HSRSejhuJ2VJpkjrHxiTbrbz6ZST1d6YSjMttm9VksB",
+      "status": "finalized",
+      "recent_blockhash": "Fd5fCXKsJdy8bRrfGrV8BdbameYVhFBYJYYw6QMafr1p",
+      "last_valid_block_height": 514291198,
+      "signed_at": "2026-11-28T11:19:18.800Z",
+      "explorer": "https://explorer.solana.com/tx/2tCNg7avCUXoNihDXUbqcuT5eDs7joX5EEQ1duiRzpoF7HSRSejhuJ2VJpkjrHxiTbrbz6ZST1d6YSjMttm9VksB?cluster=devnet",
+      "slot": 527210276,
+      "finalized_at": "2026-11-28T11:19:20.743Z",
+      "observed_finality_ms": 1943
+    },
+    {
+      "label": "/quests/beed36a5-5a6a-42f2-8519-f344176f42ac/verification",
+      "signature": "2Rd79j922wgrxTUbtVwB9TEjPpCVRMgnLLS3NAHKPWF5AAhag66QbTNhHeVLC5hz4La6zetrfYRZ27gdSYvvLQhG",
+      "status": "finalized",
+      "recent_blockhash": "45Mq1gDidVA5Q9CkJMviBvtVP5uksTT5V9EXFLJ3rH1L",
+      "last_valid_block_height": 514291241,
+      "signed_at": "2026-11-28T11:19:29.157Z",
+      "explorer": "https://explorer.solana.com/tx/2Rd79j922wgrxTUbtVwB9TEjPpCVRMgnLLS3NAHKPWF5AAhag66QbTNhHeVLC5hz4La6zetrfYRZ27gdSYvvLQhG?cluster=devnet",
+      "slot": 527210319,
+      "finalized_at": "2026-11-28T11:19:31.076Z",
+      "observed_finality_ms": 1919
+    },
+    {
+      "label": "/quests/beed36a5-5a6a-42f2-8519-f344176f42ac/settlement",
+      "signature": "3mDDQXnTh5hXWQ5atZzHB6ASWk2kuBCg77NJTtaN631Y5zQdXPo4sGQBwbhEUaz34s6Jk8PydH8W66iKNVGvs6nd",
+      "status": "finalized",
+      "recent_blockhash": "D1Kc3kp2uBj8FArwenWQ2WH4RdhHRGW73MBRGyHgQoHM",
+      "last_valid_block_height": 514291257,
+      "signed_at": "2026-11-28T11:19:32.909Z",
+      "explorer": "https://explorer.solana.com/tx/3mDDQXnTh5hXWQ5atZzHB6ASWk2kuBCg77NJTtaN631Y5zQdXPo4sGQBwbhEUaz34s6Jk8PydH8W66iKNVGvs6nd?cluster=devnet",
+      "slot": 527210335,
+      "finalized_at": "2026-11-28T11:19:34.939Z",
+      "observed_finality_ms": 2030
+    },
+    {
+      "label": "/quests/beed36a5-5a6a-42f2-8519-f344176f42ac/settlement",
+      "signature": "62c65qTbz16jRf6QG2E3ttgMxkoRhHV58i5urf5D7ENc6UsiVq3XfDFmBicKwFFirCJJdCjnV9Q5D4gZRMqsp7SJ",
+      "status": "finalized",
+      "recent_blockhash": "NP88SyzdwdeTDTgvGkNW3yCig8cuxXDRyXgzvwSLAci",
+      "last_valid_block_height": 514291273,
+      "signed_at": "2026-11-28T11:19:36.660Z",
+      "explorer": "https://explorer.solana.com/tx/62c65qTbz16jRf6QG2E3ttgMxkoRhHV58i5urf5D7ENc6UsiVq3XfDFmBicKwFFirCJJdCjnV9Q5D4gZRMqsp7SJ?cluster=devnet",
+      "slot": 527210351,
+      "finalized_at": "2026-11-28T11:19:38.584Z",
+      "observed_finality_ms": 1924
+    },
+    {
+      "label": "success:unwrap",
+      "signature": "367EuumCpc3f7LhizEVF1nnrV9Zjr1cqZgRmWPfdodH9ZwP9MccgxSPh8DaYdWSHnHp9TmxojYnNKRUtJb7yWqsr",
+      "status": "finalized",
+      "recent_blockhash": "CCgJa9oA4tUeaPdgWiwjA5y9CC3DUtFN31VHHRbHzoTy",
+      "last_valid_block_height": 514291286,
+      "signed_at": "2026-11-28T11:19:40.065Z",
+      "explorer": "https://explorer.solana.com/tx/367EuumCpc3f7LhizEVF1nnrV9Zjr1cqZgRmWPfdodH9ZwP9MccgxSPh8DaYdWSHnHp9TmxojYnNKRUtJb7yWqsr?cluster=devnet",
+      "slot": 527210364,
+      "finalized_at": "2026-11-28T11:19:42.000Z",
+      "observed_finality_ms": 1935
+    }
+  ],
+  "results": [
+    {
+      "scenario": "success",
+      "api_quest_id": "a6ee5567-e9d5-4b75-92d8-48b5ea0994b5",
+      "quest_address": "3TiYm3fT86sLnuKyM45eF3vV3pM3Upva8rAShMdhbiie",
+      "status": "paid",
+      "elapsed_ms": 263088,
+      "vault_base_units": "0",
+      "streamer_delta_base_units": "2000000",
+      "refunds": []
+    },
+    {
+      "scenario": "failure",
+      "api_quest_id": "beed36a5-5a6a-42f2-8519-f344176f42ac",
+      "quest_address": "Fp5rHiMK2uDGjAJcu7N782gX9AsfyKqVCZgrt5cZp35E",
+      "status": "refunded",
+      "elapsed_ms": 266267,
+      "vault_base_units": "0",
+      "streamer_delta_base_units": "0",
+      "refunds": [
+        {
+          "wallet": "BkUiRH6n5KZ4nznCFkVoPrFpQfZ44WMiyTBN1dgZT5xX",
+          "delta_base_units": "1000000"
+        },
+        {
+          "wallet": "8xYD6qH2mFMHhteZ2PUY7hJx546p4CGtuS9MDnFPBiJF",
+          "delta_base_units": "1000000"
+        }
+      ]
+    }
+  ],
+  "started_at": "2026-11-28T11:10:35.149Z",
+  "program_id": "Ah7QkzBa6qrUYWyFVLF5ssvEYdiwmRb7u7fLBgiZXXXP",
+  "reward_mint": "So11111111111111111111111111111111111111112",
+  "watch_stream_id": "5f9fb8fa-1d9b-4c4f-b28a-6c9bae13cff6",
+  "completed_at": "2026-11-28T11:19:42.174Z"
+}

@@ -1,0 +1,14 @@
+{
+  "observed_at": "2026-11-27T20:24:39.1388025+00:00",
+  "frontend_url": "http://localhost:3000",
+  "frontend_http_status": 200,
+  "api_status": "ready",
+  "cluster": "localnet",
+  "program_id": "DVJ2q2uu2c6mDAsDnXhQC3NxJ6ixUxQPP4RbkbHgLg6r",
+  "reward_mint": "EFRGTKBJTeehsxj85fSpL9TXHFSocHbR6GM5jqMcabzh",
+  "genesis_hash": "AxRur8vCvpeUceHjJvRz76RpSU3noaEWn3wjQF5R6TZi",
+  "stream_id": "9f7eba3d-3895-4689-9859-dae57f14be9b",
+  "stream_status": "draft",
+  "stream_title": "Local development stream — no live broadcast",
+  "browser_wallet_signing_verified": false
+}

@@ -1,0 +1,3 @@
+.sign-in{height:32px;border:1px solid #393846;border-radius:5px;background:#181821;color:#c8b0df;padding:0 9px;display:flex;align-items:center;gap:5px;font-size:8px;letter-spacing:.45px}.sign-in:disabled{color:#70d59d;border-color:#294937;background:#142019}
+.top-actions .wallet-adapter-button{height:33px!important;min-height:33px!important;padding:0 10px!important;border-radius:6px!important;background:#8b3df0!important;font-size:10px!important;line-height:1!important;white-space:nowrap;flex:0 0 auto}
+.top-actions .wallet-adapter-button:hover{background:#9d55f3!important}

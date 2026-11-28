@@ -1,0 +1,72 @@
+{
+  "cluster": "devnet",
+  "program_id": "Ah7QkzBa6qrUYWyFVLF5ssvEYdiwmRb7u7fLBgiZXXXP",
+  "reward_mint": "So11111111111111111111111111111111111111112",
+  "checked_at": "2026-11-28T11:20:09.453058+00:00",
+  "evidence_mode": "recorded_fixture_replay",
+  "cases": [
+    {
+      "scenario": "success",
+      "quest": "3TiYm3fT86sLnuKyM45eF3vV3pM3Upva8rAShMdhbiie",
+      "status": "paid",
+      "outstanding_liability_lamports": 0,
+      "vault_lamports_excluding_rent": 0,
+      "deposits": [
+        {
+          "signature": "2mcKA3yuLZK66X2TQbzNtG8HyrQTzFahY7LDoHcbCR36iKo3aHG7u6cBA4uQXSmJBz6oSfu2avkNzgV3QW8oRbsg",
+          "wallet": "BkUiRH6n5KZ4nznCFkVoPrFpQfZ44WMiyTBN1dgZT5xX",
+          "lamports": 1000000
+        },
+        {
+          "signature": "3B18RFvTU1h5NZgXTaQs3syeHPr8YE4DrxgyCN7hvGbXHNvzLNP8ijRKopvkuqQ6fgQR5Zj9QmYaUR7Zir4h1Jsw",
+          "wallet": "8xYD6qH2mFMHhteZ2PUY7hJx546p4CGtuS9MDnFPBiJF",
+          "lamports": 1000000
+        }
+      ],
+      "settlements": [
+        {
+          "signature": "2mPuyWHyFEPrCcpxMuA2weDot3Swg7TmMmLP5yVgXyYH6JPo6LN1igpQdFQ2s1paM7wmTW7pRZVEngsox1QYy9s5",
+          "recipient_token": "D6ZZZpeXyTAq3QFnDoDRo2tLYuKaLN8Wcvc1ZPRGTpC6",
+          "lamports": 2000000
+        }
+      ]
+    },
+    {
+      "scenario": "failure",
+      "quest": "Fp5rHiMK2uDGjAJcu7N782gX9AsfyKqVCZgrt5cZp35E",
+      "status": "refunded",
+      "outstanding_liability_lamports": 0,
+      "vault_lamports_excluding_rent": 0,
+      "deposits": [
+        {
+          "signature": "4FxnJ5x6LyYa9JP884XZbgt2MwxxrSJwhoLgLa7nodtudmHQYPnaK8GBRk7KwRWpK6PMoYLs1WRpWHR7tnhPcfvG",
+          "wallet": "BkUiRH6n5KZ4nznCFkVoPrFpQfZ44WMiyTBN1dgZT5xX",
+          "lamports": 1000000
+        },
+        {
+          "signature": "3zwKi8yVSoWcu2fh6bbaYZNciddpSKFAM3hCe3ibhU6s9ChTht1rsumyJ9s44kVhptD6QZBG76SGog6nCf5ygejx",
+          "wallet": "8xYD6qH2mFMHhteZ2PUY7hJx546p4CGtuS9MDnFPBiJF",
+          "lamports": 1000000
+        }
+      ],
+      "settlements": [
+        {
+          "signature": "3mDDQXnTh5hXWQ5atZzHB6ASWk2kuBCg77NJTtaN631Y5zQdXPo4sGQBwbhEUaz34s6Jk8PydH8W66iKNVGvs6nd",
+          "recipient_token": "DXugMfg14rznAapi5YXK1nkhMjQH1zZZu6Do755Ba8Af",
+          "lamports": 1000000
+        },
+        {
+          "signature": "62c65qTbz16jRf6QG2E3ttgMxkoRhHV58i5urf5D7ENc6UsiVq3XfDFmBicKwFFirCJJdCjnV9Q5D4gZRMqsp7SJ",
+          "recipient_token": "BxuHkgn6YHc2du6rXnQL9imBL6WfmgrAtNLgzNLWVNa7",
+          "lamports": 1000000
+        }
+      ]
+    }
+  ],
+  "unwrap": {
+    "signature": "367EuumCpc3f7LhizEVF1nnrV9Zjr1cqZgRmWPfdodH9ZwP9MccgxSPh8DaYdWSHnHp9TmxojYnNKRUtJb7yWqsr",
+    "payout_lamports": 2000000,
+    "rent_recovered": 1488440,
+    "fee_lamports": 5203
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "cluster": "devnet",
+  "reward_asset": "SOL",
+  "reward_mint": "So11111111111111111111111111111111111111112",
+  "program_id": "Ah7QkzBa6qrUYWyFVLF5ssvEYdiwmRb7u7fLBgiZXXXP",
+  "payer": "5Yi7NQRgRBoTRmU64zfKZfZrpJEZq1e57BD9qFKunYFA",
+  "sha256": "99f61208ac67ea17d6a3550eb824f12128365a795a013dc753595461046d5878",
+  "bytes": 391680,
+  "genesis_hash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "program_data": "5Dmf6oYkJAT3JQ7YJg5F3oCqiw7ymCpWkm7ZroFVpKyN",
+  "buffer": "HKxu7U6yzxDeoT7MnNCmPZM9GDHy4GS9999v49uNKKuD",
+  "buffer_closed": true,
+  "program_executable": true,
+  "deployed_bytes_match": true,
+  "deployment": {
+    "label": "deploy program",
+    "signature": "a3qAQrAg3ynWewcErPydqXoUBCRkBWzVdNXrDEkyyX4gJMwLMPSnwia48wnxfC1Uoh5hzszkiM5C2D6dLgxC65e",
+    "state": "finalized",
+    "recent_blockhash": "8jVMFBgULwmEUGQwTfGch3j3XWVYt6GwWGiwK2FEBktT",
+    "last_valid_block_height": 514288407,
+    "signed_at": "2026-11-28T11:07:59.132996+00:00",
+    "slot": 527207455
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "api": {
+    "passed": 73,
+    "skipped": 0,
+    "warnings": 1,
+    "seconds": 44.36
+  },
+  "contract_scenarios_passed": 8,
+  "actual_chain_api_scenarios_passed": 6,
+  "python_known_advisory_records": 0,
+  "rust_known_vulnerabilities": 0,
+  "rust_warnings": [
+    "RUSTSEC-2025-0141"
+  ],
+  "npm": {
+    "counts": {
+      "info": 0,
+      "low": 0,
+      "moderate": 3,
+      "high": 0,
+      "critical": 0
+    },
+    "findings": [
+      {
+        "package": "stream-json",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-528h-pc64-c93x"
+      },
+      {
+        "package": "stream-json",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-hqr4-qq8f-hg3x"
+      },
+      {
+        "package": "stream-json",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-mjw6-4jj6-33hc"
+      }
+    ]
+  },
+  "devnet_deployed": true,
+  "devnet_deployment_signature": "2Kpj4Dc6qWHwJ1HPxu3rS66c8s5JYg7hQqj484Y5E8TNFkbkDtT2ZYb3GhkgeLNTU8prRuke8tsNaBNv76vamVND",
+  "devnet_bootstrapped": true,
+  "devnet_reward_mint": "CU6VvcwJphoae69GjHiJZVk5APTK5qZosgvsd25RZXAp",
+  "devnet_demo_completed": true,
+  "devnet_independent_acceptance_verified": true,
+  "devnet_work_order": "resumed_after_user_funding",
+  "devnet_funding_observed_lamports": 20000000000,
+  "devnet_buffer_upload_completed": true,
+  "local_app_started": true,
+  "local_wallet_modal_checked": true,
+  "devnet_deferral_date": "2026-11-27",
+  "pitch_preparation_completed": true,
+  "timed_pitch_completed": false,
+  "browser_wallet_walkthrough_completed": false,
+  "status": "phase7_in_progress_manual_acceptance_remaining"
+}

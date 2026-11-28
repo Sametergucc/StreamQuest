@@ -1,0 +1,12 @@
+{
+  "cluster": "devnet",
+  "program_id": "GMQUTTZRxaHwJpcd252iHx3P9eeuXRntP8c2p8vrcNs1",
+  "buffer_address": "3sxF8XqEkqZ1ATx4vs3MWZMcuUNmm3XKKPwop7hHDmET",
+  "artifact_sha256": "ece35255c2b384cec0d19c58f41dac82de98d2b521b423c7a7331b783c3c48dc",
+  "buffer_bytes": 391312,
+  "finalized_buffer_matches_artifact": true,
+  "finalized_write_transactions": 423,
+  "expired_unseen_writes": 2,
+  "highest_finalized_slot": 526978577.0,
+  "executable_deployment_proved_by_this_report": false
+}

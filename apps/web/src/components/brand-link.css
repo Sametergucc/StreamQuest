@@ -1,0 +1,27 @@
+.streamquest-brand {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.streamquest-logo {
+  /* Frame the supplied wordmark or symbol within the original raster. */
+  --logo-window-width: 1853;
+  --logo-image-size: calc(2172 * 100% / var(--logo-window-width)) auto;
+  --logo-image-position: calc(175 * 100% / (2172 - var(--logo-window-width))) 37.96%;
+  display: block;
+  width: var(--brand-width, 164px);
+  max-width: 100%;
+  aspect-ratio: var(--logo-window-width) / 371;
+  background: url("/brand/streamquest-logo.png") var(--logo-image-position) / var(--logo-image-size) no-repeat;
+  mix-blend-mode: screen;
+}
+
+@supports (mask-mode: luminance) {
+  .streamquest-logo {
+    background: #fff;
+    mask: url("/brand/streamquest-logo.png") var(--logo-image-position) / var(--logo-image-size) no-repeat luminance;
+    mix-blend-mode: normal;
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "cluster": "devnet",
+  "observed_at": "2026-11-27T20:12:37.116089+00:00",
+  "program_id": "GMQUTTZRxaHwJpcd252iHx3P9eeuXRntP8c2p8vrcNs1",
+  "reward_mint": "CU6VvcwJphoae69GjHiJZVk5APTK5qZosgvsd25RZXAp",
+  "signature": "286sEybdBs1FusvoZXo7Wh4q4raYiezkPgPwf51khSPVW8MeNVEJaPnsHPbfAuwa7JSF2i34RYDokLe1LSuWE4xG",
+  "original_transaction_found": false,
+  "expiry_confirmed": true,
+  "expiry_guard": {
+    "signature": "286sEybdBs1FusvoZXo7Wh4q4raYiezkPgPwf51khSPVW8MeNVEJaPnsHPbfAuwa7JSF2i34RYDokLe1LSuWE4xG",
+    "blockhash": "4LWSu1Nv1EvwaNCRSR8UHsk8mPFV2sBn1YXrSpGA64RE",
+    "last_valid_block_height": 514066755,
+    "context_slot": 526983556,
+    "created_at": "2026-11-27T20:11:52.100848+00:00"
+  },
+  "guard_finalized_height": 514066780,
+  "success_quest_id": "eb3486a6-2ab9-4b3b-975b-33bd34a588a6",
+  "quest_address": "FiKGhVLegXaZ4z6RkFwD2DkSEUtr6xSCyjxsmqZq9nYk",
+  "quest_status": "verified_success",
+  "vault_base_units": "2000000",
+  "streamer_before_payout_base_units": "0"
+}

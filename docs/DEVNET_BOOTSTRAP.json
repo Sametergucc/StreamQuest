@@ -1,0 +1,21 @@
+{
+  "cluster": "devnet",
+  "program_id": "GMQUTTZRxaHwJpcd252iHx3P9eeuXRntP8c2p8vrcNs1",
+  "reward_mint": "CU6VvcwJphoae69GjHiJZVk5APTK5qZosgvsd25RZXAp",
+  "config": "4vom2cQnTsFhM31CWKncf1aTZ4gSjE38Qm8HJC7S5XbG",
+  "verifier": "GLwEtjDPcaE2kWcziGRUHgRFnZZ9SKUfnYge955qYcN5",
+  "coordinator": "31XDGtYewPtj9kqQYwkscdPsBv14MAPy6K7hsJx3PGfs",
+  "streamer": "65NYGFTEZQfF1FrDpjPTWFZjpwH5ZMFgmTygYBoe8xFs",
+  "viewer_a": "H44zWxPuiETY4j6WiMqE6v7L2c98V5Emmr8nDEbqVt9B",
+  "viewer_b": "DKwEAe6ZiovZRPHjxy7y5pchMk7Jk17ZY1XqkLyNC6SA",
+  "signatures": [
+    "2xXhFZJ1cGDN1woDZveS9WBPCk6ouVpHT8FA3Xi4avmRf93dGskMEkf4qvBuNvL1L1TpB9zdfnrmNp2h2HW6Y25p",
+    "wivxB6M3Hh6t733VkjSNSygSXX4zhH6dMMHVwpyeBbS8zYfZ11oG4qcHaQpiRDrbg4kxLSG2Ykv6LqzZ1VaqAMq",
+    "AzXVM7sTiSeDYvyrvtC3RPPM7X6ZqpNycrcdjftsH2NsJWiKwsmtijq2U6SsNJrozF7NrZpySpGcCqoDxuui3NH",
+    "5nHQ5shgUKw7AtiKXxaTBrSAiWHAv2Chc4GqshWBapzSU4Uaxo5iE3Y9vXWJXRuFQXJTjbSVuv3fVZnQeuCTs9vV",
+    "5F9VrBirLjJ6uVKNsxqNqMQPg4QourxrZCaQGUuU1MuqsYnMAmdMWfxpvLWCxrZRytK2igCPgbyX5GtjrQ6Cq36N",
+    "5wdb88cDdRktyVmVLQrqpZbJiyThMZWYPWAPCjvnf5Xx95Jvvwy7c35mKos3FaPeG32kHUSpxuHDvVujsA1b5f8T",
+    "5mw3iFceMR4ntXLqDdUdJegAvRGkWXc8URhrwAkAie3Ey7xe8KECBUB73nxU4W8Yh5M6BWpJqCETLLRTv1RWatQm",
+    "Dbb5DigRxQuJ8vWdtKfrJ2Hejc4FCgRKhHcA6zyBq7um234v6jhmGdra2Cttay3pDENzWpfDQfhUFZQz4R8fKXJ"
+  ]
+}

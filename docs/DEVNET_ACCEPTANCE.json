@@ -1,0 +1,51 @@
+{
+  "cluster": "devnet",
+  "observed_at": "2026-11-27T20:25:49.791673+00:00",
+  "program_id": "GMQUTTZRxaHwJpcd252iHx3P9eeuXRntP8c2p8vrcNs1",
+  "reward_mint": "CU6VvcwJphoae69GjHiJZVk5APTK5qZosgvsd25RZXAp",
+  "status": "passed",
+  "source_report": "DEVNET_DEMO_RESULTS.json",
+  "quests": [
+    {
+      "scenario": "success",
+      "quest_address": "FiKGhVLegXaZ4z6RkFwD2DkSEUtr6xSCyjxsmqZq9nYk",
+      "status": "paid",
+      "total_funded_base_units": "2000000",
+      "outstanding_liability_base_units": "0",
+      "vault_base_units": "0"
+    },
+    {
+      "scenario": "failure",
+      "quest_address": "HcEQZoR8eS7G5q2An88ceDKq4oQNFrpJMiaa5GsbD84q",
+      "status": "refunded",
+      "total_funded_base_units": "2000000",
+      "outstanding_liability_base_units": "0",
+      "vault_base_units": "0"
+    }
+  ],
+  "settlements": [
+    {
+      "scenario": "success",
+      "signature": "35uKuDrSc5ZmTpfzAaUes3kVmMm4MXKoTHBcmJrbby2nTpfW21QFwBAbzBFt6T4eEyvky2EbxFqLQKUN2s2tC6DE",
+      "slot": 526985155,
+      "recipient_wallet": "65NYGFTEZQfF1FrDpjPTWFZjpwH5ZMFgmTygYBoe8xFs",
+      "delta_base_units": "2000000"
+    },
+    {
+      "scenario": "failure",
+      "signature": "2ztgDSA5fi4YtEQPpH43aAe1nhgWCSz3NNXQmMZeaxzX8kzASKnZ2qY6JduyXZ5RoxkDGDy2y4LfPJLJvRJrBRq2",
+      "slot": 526986246,
+      "recipient_wallet": "H44zWxPuiETY4j6WiMqE6v7L2c98V5Emmr8nDEbqVt9B",
+      "delta_base_units": "1000000"
+    },
+    {
+      "scenario": "failure",
+      "signature": "4jV716sbYnkzxiKgpMjD1Pya6pazF8vCC5gseFax9qbrHwwxEtzj8RdPMVXxT1rMYLKsZYMb5aVqgqM5mWmt9Nq9",
+      "slot": 526986261,
+      "recipient_wallet": "DKwEAe6ZiovZRPHjxy7y5pchMk7Jk17ZY1XqkLyNC6SA",
+      "delta_base_units": "1000000"
+    }
+  ],
+  "timed_pitch_completed": false,
+  "browser_extension_signing_verified": false
+}

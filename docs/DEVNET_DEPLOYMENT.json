@@ -1,0 +1,21 @@
+{
+  "cluster": "devnet",
+  "observed_at": "2026-11-27T20:24:47.094087+00:00",
+  "rpc": "https://api.devnet.solana.com",
+  "genesis_hash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "deployer": "5Yi7NQRgRBoTRmU64zfKZfZrpJEZq1e57BD9qFKunYFA",
+  "program_id": "GMQUTTZRxaHwJpcd252iHx3P9eeuXRntP8c2p8vrcNs1",
+  "artifact_sha256": "ece35255c2b384cec0d19c58f41dac82de98d2b521b423c7a7331b783c3c48dc",
+  "program_bytes": 391312,
+  "balance_lamports": 17739418200,
+  "required_lamports": 4478280080,
+  "status": "deployed_and_bootstrapped",
+  "deployed": true,
+  "deployment_signature": "2Kpj4Dc6qWHwJ1HPxu3rS66c8s5JYg7hQqj484Y5E8TNFkbkDtT2ZYb3GhkgeLNTU8prRuke8tsNaBNv76vamVND",
+  "reward_mint": "CU6VvcwJphoae69GjHiJZVk5APTK5qZosgvsd25RZXAp",
+  "deployed_artifact_sha256": "ece35255c2b384cec0d19c58f41dac82de98d2b521b423c7a7331b783c3c48dc",
+  "artifact_matches_deployed": true,
+  "buffer_address": "3sxF8XqEkqZ1ATx4vs3MWZMcuUNmm3XKKPwop7hHDmET",
+  "buffer_lamports": 0,
+  "buffer_fully_written": false
+}
