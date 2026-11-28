@@ -8,6 +8,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { TwitchDirectory } from "@/components/twitch-directory";
+import { PreviewWatchRoomForm } from "@/components/preview-watch-room";
 import { closeBroadcast, createBroadcast, listGameStreams, localStreamerSignup, type CommunityStream } from "@/lib/community";
 import { gameArt, type Game } from "@/lib/games";
 import { ensureAuthenticated } from "@/lib/quest-transactions";
@@ -27,12 +28,7 @@ export function GameDirectory({ game }: { game: Game }) {
         </div>
       </section>
       <TwitchDirectory game={game.slug} />
-      {discoveryOnly ? (
-        <section className="game-pane" aria-labelledby="streams-heading">
-          <h2 id="streams-heading">StreamQuest rooms</h2>
-          <p>Rooms, challenges, and voting are unavailable in this preview.</p>
-        </section>
-      ) : <GameDirectoryRooms game={game} />}
+      {discoveryOnly ? <PreviewWatchRoomForm game={game.slug} /> : <GameDirectoryRooms game={game} />}
     </div>
   );
 }

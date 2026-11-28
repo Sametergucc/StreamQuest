@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-28 — Shareable watch rooms
+
+- Added a watch-room form to all six Vercel game pages. Valid Twitch and YouTube links open the existing player with a room URL visitors can share.
+
 ## 2026-11-28 — Vercel discovery preview
 
 - Added an opt-in discovery build for the welcome page, game gallery and public Twitch channels. It renders an availability notice for StreamQuest rooms.

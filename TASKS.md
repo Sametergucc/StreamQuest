@@ -91,6 +91,7 @@
 - [x] Verify the SOL settlement scenarios and expose the separate local Devnet preview. Independently checked the 0.002 SOL payout, the two 0.001 SOL refunds, native SOL redemption and both empty vaults. The recorded test room runs at port 3001. See `docs/DEVNET_SOL.md`.
 - [x] Add three verified Twitch channel picks to each of the six game directories. Render one official player on selection and link to the live category. The component checks covered all six categories, and the local GTA VI browser check covered player rendering, switching, and closing.
 - [x] Deploy the requested Vercel discovery preview and verify its URL without login. One home, one gallery and six game page checks passed as a guest. Cloud room publishing, funding, vote and verification flows require a public API and worker.
+- [x] Add the public watch-room form and shareable playback link to all six preview game categories. Verified Twitch and YouTube watch routes and invalid-provider rejection on Vercel.
 
 **Completed demo:** `blockchain/scripts/devnet-demo.sh` / `devnet-demo.ts` completed both actual Devnet scenarios. The completed private journal blocks another funded run. A safely stopped unseen payout was inspected, allowed to expire and recovered against the existing quest. Public results and independent RPC acceptance are recorded. OCR uses explicitly labeled historical screenshot replay; no new gameplay authenticity is claimed.
 

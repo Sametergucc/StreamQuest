@@ -162,3 +162,7 @@ The Vercel build can enable `NEXT_PUBLIC_DISCOVERY_ONLY` to serve the home page,
 Vercel can classify the first upload of a new project as Production. The successful Preview package uses a build guard that requires the Vercel-provided `VERCEL_ENV` to be `preview`. Include `.npmrc` so the remote frozen installation uses the lockfile's peer dependency setting. [Vercel system environment variables](https://vercel.com/docs/environment-variables/system-environment-variables)
 
 The user requested direct public access. The dedicated discovery project had exactly one Ready deployment when its Vercel login setting was disabled. Anonymous HTTP checks verified the direct URL and all game pages. Keep this public project scoped to discovery builds. [Vercel Authentication project setting](https://vercel.com/docs/deployment-protection/methods-to-protect-deployments/vercel-authentication#how-to-manage-vercel-authentication-with-the-api)
+
+## ADR-035 — Provide link-shared rooms in frontend preview
+
+The public preview room form normalizes an HTTPS Twitch or YouTube address into a provider and video ID. The watch route validates the game, title, and provider ID again and uses the existing embed player. Only the room title and normalized provider ID appear in the shared URL. This mode has no shared listing or settlement state. Authenticated room publication, votes, and funding remain part of the API-backed stack.
