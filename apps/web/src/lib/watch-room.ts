@@ -18,21 +18,24 @@ export function watchVideo(provider: string | undefined, id: string | undefined)
 }
 
 export function parseWatchVideo(value: string) {
+  const input = value.trim();
+  if (!input || input.length > 512) return null;
   let url: URL;
   try {
-    url = new URL(value.trim());
+    url = new URL(/^[a-z][a-z0-9+.-]*:/i.test(input) ? input : `https://${input}`);
   } catch {
     return null;
   }
   if (url.protocol !== "https:" || url.port || url.username || url.password) return null;
 
   const path = url.pathname.replace(/\/$/, "");
-  if (url.hostname === "twitch.tv" || url.hostname === "www.twitch.tv") {
+  if (["twitch.tv", "www.twitch.tv", "m.twitch.tv"].includes(url.hostname)) {
     return watchVideo("twitch", path.slice(1));
   }
   if (url.hostname === "youtu.be") return watchVideo("youtube", path.slice(1));
   if (["youtube.com", "www.youtube.com", "m.youtube.com"].includes(url.hostname)) {
     if (path.startsWith("/live/")) return watchVideo("youtube", path.slice(6));
+    if (path.startsWith("/shorts/")) return watchVideo("youtube", path.slice(8));
     if (path === "/watch") {
       const ids = url.searchParams.getAll("v");
       if (ids.length === 1) return watchVideo("youtube", ids[0]);

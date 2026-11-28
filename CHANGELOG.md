@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-28 — Public watch-room form submission
+
+- Moved the watch-room form above channel picks and made it work without client-side JavaScript. The form accepts common Twitch and YouTube links without an HTTPS prefix and reports invalid input beside the relevant field.
+- Reassigned the stable Vercel address and verified anonymous submissions to Twitch and YouTube watch rooms.
+
 ## 2026-11-28 — Shareable watch rooms
 
 - Added a watch-room form to all six Vercel game pages. Valid Twitch and YouTube links open the existing player with a room URL visitors can share.

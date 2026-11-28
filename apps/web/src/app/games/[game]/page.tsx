@@ -10,8 +10,16 @@ export async function generateMetadata({ params }: Params) {
   return { title: game ? `${game.title} broadcasts · StreamQuest` : "Game not found · StreamQuest" };
 }
 
-export default async function GamePage({ params }: Params) {
+export default async function GamePage({ params, searchParams }: Params & {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
   const game = findGame((await params).game);
   if (!game) notFound();
-  return <main className="game-page"><GameNav /><GameDirectory key={game.slug} game={game} /></main>;
+  const error = process.env.NEXT_PUBLIC_DISCOVERY_ONLY === "true" ? (await searchParams).roomError : undefined;
+  return (
+    <main className="game-page">
+      <GameNav />
+      <GameDirectory key={game.slug} game={game} watchRoomError={typeof error === "string" ? error : undefined} />
+    </main>
+  );
 }

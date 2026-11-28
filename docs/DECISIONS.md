@@ -165,4 +165,4 @@ The user requested direct public access. The dedicated discovery project had exa
 
 ## ADR-035 — Provide link-shared rooms in frontend preview
 
-The public preview room form normalizes an HTTPS Twitch or YouTube address into a provider and video ID. The watch route validates the game, title, and provider ID again and uses the existing embed player. Only the room title and normalized provider ID appear in the shared URL. This mode has no shared listing or settlement state. Authenticated room publication, votes, and funding remain part of the API-backed stack.
+The public preview room form submits to the server without client-side JavaScript. The handler normalizes a supported Twitch or YouTube address into a provider and video ID, validates the game and title, and returns a 303 redirect. The watch route validates the game, title, and provider ID again and uses the existing embed player. Only the room title and normalized provider ID appear in the shared URL. Authenticated room publication, votes, and funding use the API-backed stack.

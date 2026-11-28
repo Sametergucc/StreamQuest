@@ -1,28 +1,14 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
-import { useRouter } from "next/navigation";
+import { useState } from "react";
 import { Link2, Radio } from "lucide-react";
 import type { GameSlug } from "@/lib/games";
-import { parseWatchVideo, watchRoomHref, watchRoomTitle } from "@/lib/watch-room";
-
-export function PreviewWatchRoomForm({ game }: { game: GameSlug }) {
-  const router = useRouter();
-  const [error, setError] = useState("");
-
-  function openRoom(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const form = new FormData(event.currentTarget);
-    const title = watchRoomTitle(String(form.get("title") ?? ""));
-    const video = parseWatchVideo(String(form.get("broadcast") ?? ""));
-    if (!title || !video) {
-      setError(title ? "Enter a valid Twitch channel or YouTube video link." : "Enter a room title.");
-      return;
-    }
-
-    setError("");
-    router.push(watchRoomHref(game, title, video.video_provider, video.video_id));
-  }
+export function PreviewWatchRoomForm({ game, error }: { game: GameSlug; error?: string }) {
+  const errorMessage = error === "title"
+    ? "Enter a room title of up to 120 characters."
+    : error === "broadcast"
+      ? "Enter a Twitch channel URL or a direct YouTube video or live URL."
+      : null;
 
   return (
     <section id="broadcast" className="game-pane" aria-labelledby="broadcast-heading">
@@ -31,13 +17,16 @@ export function PreviewWatchRoomForm({ game }: { game: GameSlug }) {
         <Radio size={19} aria-hidden="true" />
       </div>
       <p>Share a Twitch or YouTube broadcast with anyone who has the room link.</p>
-      <form className="game-form" onSubmit={openRoom}>
-        <label>Room title<input name="title" required maxLength={120} /></label>
-        <label>Broadcast URL<input name="broadcast" type="url" required maxLength={512}
-          placeholder="https://www.twitch.tv/your_channel" /></label>
+      <form className="game-form" action={`/games/${game}/watch/open`} method="post">
+        <label>Room title<input name="title" required maxLength={120} aria-invalid={error === "title" || undefined}
+          aria-describedby={error === "title" ? "watch-room-error" : undefined} /></label>
+        <label>Broadcast URL<input name="broadcast" type="text" inputMode="url" required maxLength={512}
+          autoCapitalize="none" spellCheck={false} placeholder="twitch.tv/your_channel"
+          aria-invalid={error === "broadcast" || undefined}
+          aria-describedby={error === "broadcast" ? "watch-room-error" : undefined} /></label>
         <button type="submit" className="game-button game-button-primary">Open watch room</button>
       </form>
-      {error && <p className="game-error" role="alert">{error}</p>}
+      {errorMessage && <p className="game-error" id="watch-room-error" role="alert">{errorMessage}</p>}
       <p>Preview rooms are shared by link. Voting and rewards are available in the full StreamQuest app.</p>
     </section>
   );

@@ -239,6 +239,7 @@
 .game-pane h2 { margin: 0; font-size: 24px; letter-spacing: -.035em; }
 .game-pane-heading, .game-watch-heading { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 .game-pane-heading + *, .game-pane > p + *, .game-form + * { margin-top: 16px; }
+.game-content > #broadcast { margin-bottom: 18px; }
 .twitch-directory { margin-bottom: 18px; }
 .twitch-channel-list {
   display: grid;

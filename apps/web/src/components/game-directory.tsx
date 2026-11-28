@@ -15,7 +15,7 @@ import { ensureAuthenticated } from "@/lib/quest-transactions";
 
 const pageSize = 12;
 
-export function GameDirectory({ game }: { game: Game }) {
+export function GameDirectory({ game, watchRoomError }: { game: Game; watchRoomError?: string }) {
   const discoveryOnly = process.env.NEXT_PUBLIC_DISCOVERY_ONLY === "true";
 
   return (
@@ -27,8 +27,9 @@ export function GameDirectory({ game }: { game: Game }) {
           <h1>{game.title}</h1>
         </div>
       </section>
+      {discoveryOnly && <PreviewWatchRoomForm game={game.slug} error={watchRoomError} />}
       <TwitchDirectory game={game.slug} />
-      {discoveryOnly ? <PreviewWatchRoomForm game={game.slug} /> : <GameDirectoryRooms game={game} />}
+      {!discoveryOnly && <GameDirectoryRooms game={game} />}
     </div>
   );
 }
